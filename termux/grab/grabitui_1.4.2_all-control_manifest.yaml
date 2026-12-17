@@ -1,0 +1,30 @@
+ new Debian package, version 2.0.
+ size 4764 bytes: control archive=628 bytes.
+     389 bytes,    11 lines      control
+     263 bytes,     3 lines      md5sums
+ Package: grabitui
+ Version: 1.4.2
+ Architecture: all
+ Maintainer: Johnathon Brock Mattson-McCarty <crypto_code_weaver_syndicate@proton.me>
+ Installed-Size: 14
+ Section: net
+ Priority: optional
+ Depends: grab-cli, python
+ Description: GRABITUI terminal user interface for GRAB.
+  Textual frontend for the grab-cli downloader with storage,
+  destination, configuration, diagnostics, and log controls.
+drwxr-xr-x root/root         0 2026-11-18 11:15 ./
+drwxr-xr-x root/root         0 2026-11-18 11:15 ./data/
+drwxr-xr-x root/root         0 2026-11-18 11:15 ./data/data/
+drwxr-xr-x root/root         0 2026-11-18 11:15 ./data/data/com.termux/
+drwxr-xr-x root/root         0 2026-11-18 11:15 ./data/data/com.termux/files/
+drwx------ root/root         0 2026-11-18 11:15 ./data/data/com.termux/files/usr/
+drwx------ root/root         0 2026-11-18 11:15 ./data/data/com.termux/files/usr/bin/
+-rwx------ root/root      9666 2026-11-18 11:15 ./data/data/com.termux/files/usr/bin/grabitui
+drwx------ root/root         0 2026-11-18 11:15 ./data/data/com.termux/files/usr/share/
+drwx------ root/root         0 2026-11-18 11:15 ./data/data/com.termux/files/usr/share/doc/
+drwx------ root/root         0 2026-11-18 11:15 ./data/data/com.termux/files/usr/share/doc/grabitui/
+-rw------- root/root      1636 2026-11-18 09:35 ./data/data/com.termux/files/usr/share/doc/grabitui/README.md
+drwx------ root/root         0 2026-11-18 11:15 ./data/data/com.termux/files/usr/share/man/
+drwx------ root/root         0 2026-11-18 11:15 ./data/data/com.termux/files/usr/share/man/man1/
+-rw------- root/root      1661 2026-11-18 11:15 ./data/data/com.termux/files/usr/share/man/man1/grabitui.1

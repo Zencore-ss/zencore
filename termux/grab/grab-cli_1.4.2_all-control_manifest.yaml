@@ -1,0 +1,48 @@
+ Package: grab-cli
+ Version: 1.4.2
+ Architecture: all
+ Maintainer: Johnathon Brock Mattson-McCarty <crypto_code_weaver_syndicate@proton.me>
+ Installed-Size: 55
+ Section: net
+ Priority: optional
+ Depends: bash, curl, coreutils, grep, sed, gawk
+ Conflicts: grab
+ Replaces: grab
+ Description: GRAB command-line download manager for Termux.
+  Modular Bash downloader with selectable Android/Termux storage destinations,
+  persistent logs, optional Termux notifications, media, and website tools.
+drwxr-xr-x root/root         0 2026-11-18 11:15 ./
+drwxr-xr-x root/root         0 2026-11-18 11:15 ./data/
+drwxr-xr-x root/root         0 2026-11-18 11:15 ./data/data/
+drwxr-xr-x root/root         0 2026-11-18 11:15 ./data/data/com.termux/
+drwxr-xr-x root/root         0 2026-11-18 11:15 ./data/data/com.termux/files/
+drwx------ root/root         0 2026-11-18 11:15 ./data/data/com.termux/files/usr/
+drwx------ root/root         0 2026-11-18 11:15 ./data/data/com.termux/files/usr/bin/
+-rwx------ root/root       736 2026-11-18 11:15 ./data/data/com.termux/files/usr/bin/grab
+drwx------ root/root         0 2026-11-18 11:15 ./data/data/com.termux/files/usr/lib/
+drwx------ root/root         0 2026-11-18 11:15 ./data/data/com.termux/files/usr/lib/grab/
+-rw------- root/root      4488 2026-11-18 09:35 ./data/data/com.termux/files/usr/lib/grab/arguments.sh
+-rw------- root/root      8003 2026-11-18 10:59 ./data/data/com.termux/files/usr/lib/grab/config.sh
+-rw------- root/root      1721 2026-11-18 09:35 ./data/data/com.termux/files/usr/lib/grab/destinations.sh
+-rw------- root/root      3285 2026-11-18 08:13 ./data/data/com.termux/files/usr/lib/grab/downloader.sh
+-rw------- root/root      2859 2026-10-23 05:43 ./data/data/com.termux/files/usr/lib/grab/filenames.sh
+-rw------- root/root      2740 2026-10-23 05:43 ./data/data/com.termux/files/usr/lib/grab/http.sh
+-rw------- root/root      2471 2026-11-18 08:13 ./data/data/com.termux/files/usr/lib/grab/logging.sh
+-rw------- root/root      1737 2026-11-18 08:13 ./data/data/com.termux/files/usr/lib/grab/media.sh
+-rw------- root/root       762 2026-11-18 08:13 ./data/data/com.termux/files/usr/lib/grab/notifications.sh
+-rw------- root/root        80 2026-10-23 05:43 ./data/data/com.termux/files/usr/lib/grab/pages.sh
+-rw------- root/root      3599 2026-11-18 08:13 ./data/data/com.termux/files/usr/lib/grab/reporting.sh
+-rw------- root/root      1307 2026-11-18 08:13 ./data/data/com.termux/files/usr/lib/grab/site_mirror.sh
+-rw------- root/root       517 2026-10-23 05:43 ./data/data/com.termux/files/usr/lib/grab/validation.sh
+drwx------ root/root         0 2026-11-18 11:15 ./data/data/com.termux/files/usr/share/
+drwx------ root/root         0 2026-11-18 11:15 ./data/data/com.termux/files/usr/share/doc/
+drwx------ root/root         0 2026-11-18 11:15 ./data/data/com.termux/files/usr/share/doc/grab/
+-rw------- root/root       478 2026-10-23 05:43 ./data/data/com.termux/files/usr/share/doc/grab/ARCHITECTURE.md
+-rw------- root/root      1483 2026-11-18 09:35 ./data/data/com.termux/files/usr/share/doc/grab/CONFIGURATION.md
+-rw------- root/root      4105 2026-11-18 09:35 ./data/data/com.termux/files/usr/share/doc/grab/README.md
+-rw------- root/root       788 2026-10-23 05:43 ./data/data/com.termux/files/usr/share/doc/grab/TROUBLESHOOTING.md
+-rw------- root/root      1586 2026-11-18 08:13 ./data/data/com.termux/files/usr/share/doc/grab/USAGE.md
+-rw------- root/root       732 2026-11-18 09:35 ./data/data/com.termux/files/usr/share/doc/grab/grab.conf.example
+drwx------ root/root         0 2026-11-18 11:15 ./data/data/com.termux/files/usr/share/man/
+drwx------ root/root         0 2026-11-18 11:15 ./data/data/com.termux/files/usr/share/man/man1/
+-rw------- root/root      3000 2026-11-18 11:14 ./data/data/com.termux/files/usr/share/man/man1/grab.1
